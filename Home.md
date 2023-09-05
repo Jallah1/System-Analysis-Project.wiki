@@ -24,7 +24,7 @@ A review of the existing website with feedback from the student body, provided t
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
+The main problem with converting the Web app to a Mobile app is going to be the size of the mobile device. We would have to find a way to shrink the size of the original web app without getting rid of any important factors that students and parents would need to navigate through the app. That's going to be the main obstacle in making the mobile app.
 
 If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
 
@@ -34,10 +34,10 @@ If the conversion is shown in the wireframe, make sure to reference it (_in the 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
+1. Got rid of most of the drop menus 
     * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+2. Moved the places of some buttons
+    * In order to create space for more links and pages, I moved some buttons to the side of the screen.  
 
 No other items were removed from the initial mockup.
 
