@@ -44,3 +44,6 @@ No other items were removed from the initial mockup.
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
 
+![](https://github.com/Jallah1/System-Analysis-Project/blob/main/images/thumbnail_IMG_0359.jpg)
+
+
