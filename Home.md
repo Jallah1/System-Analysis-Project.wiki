@@ -26,7 +26,6 @@ A review of the existing website with feedback from the student body, provided t
 ## Changes made to convert functions
 The main problem with converting the Web app to a Mobile app is going to be the size of the mobile device. We would have to find a way to shrink the size of the original web app without getting rid of any important factors that students and parents would need to navigate through the app. That's going to be the main obstacle in making the mobile app.
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
