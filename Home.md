@@ -3,6 +3,8 @@ Welcome to the System-Analysis-Project wiki!
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
 # This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
+![](https://github.com/Jallah1/System-Analysis-Project/blob/main/images/IMG_0357.jpg)
+
 
 ***
 
