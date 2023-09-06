@@ -13,7 +13,9 @@ Welcome to the System-Analysis-Project wiki!
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](https://github.com/Jallah1/System-Analysis-Project/blob/main/images/thumbnail_IMG_0334.jpg)
+![Wireframe for mobile app conversion]
+![](https://github.com/Jallah1/System-Analysis-Project/blob/main/images/thumbnail_IMG_0371.jpg)
+
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
