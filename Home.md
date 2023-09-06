@@ -24,7 +24,7 @@ A review of the existing website with feedback from the student body, provided t
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-The main problem with converting the Web app to a Mobile app is going to be the size of the mobile device. We would have to find a way to shrink the size of the original web app without getting rid of any important factors that students and parents would need to navigate through the app. That's going to be the main obstacle in making the mobile app.
+The main problem with converting the Web app to a Mobile app is going to be the size of the mobile device. We took the menu from the top of the Millikin page and put it into a hamburger Manu. We also moved some context of the page into the hamburger menu so students wouldn't have to keep scrolling. 
 
 
 <!-- finally we'll add the removed items -->
@@ -33,10 +33,7 @@ The main problem with converting the Web app to a Mobile app is going to be the 
 Here we list any items removed due to space restrictions and why they were ("not an essential function")
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. Got rid of most of the drop menus 
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. Moved the places of some buttons
-    * In order to create space for more links and pages, I moved some buttons to the side of the screen.  
+1. Removed various pictures and visual affects in order to create space. 
 
 No other items were removed from the initial mockup.
 
